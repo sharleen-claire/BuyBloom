@@ -1,0 +1,96 @@
+h1{
+text-align: center;
+font-size: 40px;
+text-decoration:underline ;
+
+}
+#Shipping{
+color:red;
+
+}
+
+#Paragraph1{
+font-weight:bold ;
+
+}
+
+
+.Paragraph{
+font-style: italic;
+
+}
+#Membership{
+background-color: aqua;
+margin: 60px;
+padding: 30px;
+border-radius: 20px;
+color: white;
+
+}
+#Membership:hover{
+background-color: darkgoldenrod;
+color: gold;
+
+}
+
+#vip{
+display:flex ;
+margin:30px ;
+gap: 20px;
+
+}
+
+#vip img{
+border-radius: 10px;
+
+}
+
+#main{
+display:flex ;
+flex-direction: column;
+justify-content: space-between;
+align-items: flex-start ;
+gap: 20px;
+padding: 40px;
+background-color: lawngreen;
+
+
+}
+
+.services{
+flex: 1;
+background-color: orange;
+margin-right: 2opx;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+color:red ;
+box-shadow: 0 4px 10px rgba(0 ,0, 0, 0.2)
+
+}
+.services h2 {
+font-size: 24px;
+margin-bottom: 10px;
+
+
+}
+.services p{
+font-size: 14px;
+line-height: 1.6;
+color: chartreuse;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,39 @@
+h1{color: rgb(251, 20, 255);
+    font-size: 40px;
+    text-align: center;
+    background-color: black;
+    line-height:9opx ;
+    text-shadow: 8px 8px 8px purple ;
+
+
+
+    
+}
+h1:hover{
+background-color: darkviolet
+
+
+    }
+p{
+font-weight:bolder ;
+font-style:italic ;
+    }
+ img{
+   width:270px ;
+   height:200px ; 
+   border: radius 10px; ;
+ }
+a{
+    background-color: darkviolet;
+    margin-right:20px ;
+    padding: 10px;
+    border-radius: 10px;
+    color: darkred;
+    text-decoration:none ;
+    a:hover{
+        background-color: chartreuse;
+    }
+}
+    
+
+
